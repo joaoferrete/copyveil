@@ -1,7 +1,10 @@
 name: PR title
 
+# `pull_request`, not `pull_request_target`: GitHub blocks the latter by
+# default in public repositories since 2026-12-02, and this check only reads
+# the PR, so it needs nothing the PR's own read-only token lacks.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened]
 
 permissions:
