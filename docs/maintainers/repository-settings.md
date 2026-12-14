@@ -43,6 +43,7 @@ Two rulesets, so the maintainer can merge without an approval while nobody, main
 - Enable Dependabot alerts and security updates.
 - Enable secret scanning and push protection.
 - Workflow permissions: read-only by default (each workflow asks for what it needs).
+- Actions event policy: allow `pull_request_target` for `.github/workflows/labeler.yml` only. GitHub blocks the event by default in public repositories since 2026-12-02, and the labeler needs it to label Dependabot and fork PRs, whose `pull_request` token is read-only. It never checks out the PR's code, which is what keeps the event safe. Every other workflow uses `pull_request`.
 
 ## Secrets
 
