@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/joaoferrete/copyveil/compare/v0.1.0...v0.1.1) (2026-12-15)
+
+
+### Bug fixes
+
+* **deps:** update serde_json past RUSTSEC-2026-0649, 0650 and 0659 ([#47](https://github.com/joaoferrete/copyveil/issues/47)) ([0a5da61](https://github.com/joaoferrete/copyveil/commit/0a5da61aac3c19ba44bf50955a80226fc8a4b3fa))
+
 ## 0.1.0 (2026-11-18)
 
 
